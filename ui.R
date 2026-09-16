@@ -482,5 +482,16 @@ ui <- bslib::page_navbar(
         )
       )
     )
+  ),
+
+  # ── TAB 6: TESTING AUTO-UPDATE ───────────────────────────
+  bslib::nav_panel(
+    title = "Testing-Auto-Update", value = "testing_auto_update",
+    bslib::card(
+      bslib::card_header("Testing Auto-Update"),
+      bslib::card_body(
+        shiny::tags$p("Placeholder tab for testing auto-update behaviour.")
+      )
+    )
   )
 )
